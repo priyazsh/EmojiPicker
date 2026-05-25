@@ -1,0 +1,86 @@
+body {
+
+  margin: 0;
+
+  width: 400px;
+  height: 600px;
+
+  overflow-y: auto;
+
+  background: #0f172a;
+
+  color: white;
+
+  font-family: sans-serif;
+}
+
+.topbar {
+
+  position: sticky;
+
+  top: 0;
+
+  padding: 10px;
+
+  background: #0f172a;
+
+  border-bottom:
+    1px solid #1e293b;
+}
+
+#search {
+
+  width: 100%;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #1e293b;
+
+  color: white;
+
+  outline: none;
+}
+
+#emoji-container {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(7, 1fr);
+
+  gap: 8px;
+
+  padding: 10px;
+}
+
+.emoji-btn {
+
+  border: none;
+
+  background: #1e293b;
+
+  color: white;
+
+  border-radius: 10px;
+
+  padding: 10px;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  transition: 0.15s;
+}
+
+.emoji-btn:hover {
+
+  background: #334155;
+
+  transform: scale(1.08);
+}

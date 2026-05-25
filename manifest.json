@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Emoji Picker",
+  "version": "1.0",
+  "description": "Simple emoji picker extension",
+  "action": {
+    "default_popup": "emoji.html"
+  },
+  "permissions": [
+    "clipboardWrite"
+  ],
+  "icons": {
+    "128": "assets/icon.png"
+  }
+}
